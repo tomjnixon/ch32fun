@@ -247,8 +247,12 @@ int main()
 	// Just debug stuff.
 	printf( "Setup OK\n" );
 
+	Delay_Ms(1); // let some pulses through
+
 	while(1)
 	{
+		__WFI();
+		printf("woke up\n");
 	}
 }
 
